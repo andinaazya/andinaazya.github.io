@@ -1,1015 +1,209 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<meta name="google-site-verification"
-      content="COvB6wYR0l9hxY2O_hAEqm0nVlQq3Eo6xtaTBjJhpNs">
-
-<title>Where Words Remain — Andina Azya Rahmadani</title>
-
-<meta name="description"
-      content="Where Words Remain — a personal poetry archive by Andina Azya Rahmadani.">
-
-<meta name="author"
-      content="Andina Azya Rahmadani">
-
-<link rel="canonical"
-      href="https://andinaazya.github.io/">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Words Remain — Midnight Poetry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <style>
-
-/* =========================
-   BASE
-========================= */
-
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    margin: 0;
-    background: #f5f0e8;
-    color: #292621;
-    font-family: Arial, sans-serif;
-    line-height: 1.7;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-::selection {
-    background: #292621;
-    color: #f5f0e8;
-}
-
-
-/* =========================
-   NAVIGATION
-========================= */
-
-nav {
-    position: absolute;
-    top: 0;
-    left: 0;
-
-    width: 100%;
-
-    padding: 30px 7%;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    z-index: 20;
-}
-
-.logo {
-    font-family: Georgia, serif;
-    font-size: 21px;
-}
-
-.menu {
-    display: flex;
-    gap: 30px;
-
-    font-size: 10px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-.menu a {
-    position: relative;
-}
-
-.menu a::after {
-    content: "";
-
-    position: absolute;
-    left: 0;
-    bottom: -7px;
-
-    width: 0;
-    height: 1px;
-
-    background: #292621;
-
-    transition: .3s;
-}
-
-.menu a:hover::after {
-    width: 100%;
-}
-
-
-/* =========================
-   HERO
-========================= */
-
-.hero {
-    min-height: 92vh;
-
-    display: flex;
-    align-items: center;
-
-    padding: 150px 7% 110px;
-
-    background:
-        radial-gradient(
-            circle at 82% 20%,
-            rgba(215, 204, 190, .55),
-            transparent 31%
-        ),
-        linear-gradient(
-            135deg,
-            #eee7dc,
-            #f8f4ed
-        );
-}
-
-.hero-inner {
-    width: 100%;
-    max-width: 1120px;
-
-    margin: auto;
-}
-
-.eyebrow {
-    font-size: 10px;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-
-    opacity: .5;
-}
-
-h1 {
-    margin: 30px 0 38px;
-
-    font-family: Georgia, serif;
-    font-weight: normal;
-
-    font-size: clamp(65px, 11vw, 145px);
-
-    line-height: .86;
-
-    letter-spacing: -4px;
-}
-
-h1 em {
-    font-style: italic;
-}
-
-.tagline {
-    max-width: 460px;
-
-    font-family: Georgia, serif;
-
-    font-size: 20px;
-    line-height: 1.55;
-}
-
-.hero-note {
-    margin-top: 70px;
-
-    font-size: 9px;
-    letter-spacing: 3px;
-
-    text-transform: uppercase;
-
-    opacity: .4;
-}
-
-
-/* =========================
-   BUTTON
-========================= */
-
-.button {
-    display: inline-block;
-
-    margin-top: 32px;
-
-    padding: 13px 22px;
-
-    border: 1px solid #292621;
-
-    font-size: 10px;
-    letter-spacing: 2px;
-
-    text-transform: uppercase;
-
-    transition: .3s;
-}
-
-.button:hover {
-    background: #292621;
-    color: #f5f0e8;
-}
-
-
-/* =========================
-   GENERAL SECTIONS
-========================= */
-
-section {
-    padding: 120px 7%;
-}
-
-.section-inner {
-    max-width: 1100px;
-    margin: auto;
-}
-
-.section-label {
-    font-size: 10px;
-    letter-spacing: 4px;
-
-    text-transform: uppercase;
-
-    opacity: .5;
-}
-
-h2 {
-    margin: 22px 0 65px;
-
-    font-family: Georgia, serif;
-    font-weight: normal;
-
-    font-size: clamp(55px, 8vw, 90px);
-
-    line-height: .95;
-}
-
-
-/* =========================
-   POEMS
-========================= */
-
-#poems {
-    background: #f5f0e8;
-}
-
-.poem-list {
-    border-top: 1px solid #aaa198;
-}
-
-.poem-row {
-    display: grid;
-
-    grid-template-columns: 70px 1fr 40px;
-
-    align-items: center;
-
-    gap: 20px;
-
-    padding: 30px 0;
-
-    border-bottom: 1px solid #aaa198;
-
-    transition:
-        padding .35s,
-        background .35s;
-}
-
-.poem-row:hover {
-    padding-left: 18px;
-    padding-right: 18px;
-
-    background: rgba(41, 38, 33, .035);
-}
-
-.poem-number {
-    font-size: 10px;
-    letter-spacing: 2px;
-
-    opacity: .45;
-}
-
-.poem-title {
-    font-family: Georgia, serif;
-
-    font-size: clamp(26px, 4vw, 40px);
-
-    font-weight: normal;
-}
-
-.poem-arrow {
-    text-align: right;
-
-    font-size: 22px;
-
-    opacity: .5;
-
-    transition: transform .3s;
-}
-
-.poem-row:hover .poem-arrow {
-    transform: translateX(5px);
-}
-
-
-/* COMING SOON */
-
-.coming-soon {
-    cursor: default;
-}
-
-.coming-soon:hover {
-    padding-left: 0;
-    padding-right: 0;
-
-    background: transparent;
-}
-
-.coming-soon .poem-title {
-    opacity: .55;
-}
-
-.coming-label {
-    display: block;
-
-    margin-top: 5px;
-
-    font-family: Arial, sans-serif;
-
-    font-size: 9px;
-
-    letter-spacing: 2px;
-
-    text-transform: uppercase;
-
-    opacity: .45;
-}
-
-
-/* =========================
-   ABOUT THE AUTHOR
-========================= */
-
-.about-section {
-    background: #292621;
-    color: #f5f0e8;
-}
-
-.about-grid {
-    display: grid;
-
-    grid-template-columns: 1fr 1fr;
-
-    gap: 100px;
-
-    align-items: start;
-}
-
-.about-section .section-label {
-    opacity: .5;
-}
-
-.about-section h2 {
-    margin-bottom: 0;
-}
-
-.about-text {
-    max-width: 530px;
-
-    padding-top: 8px;
-
-    font-family: Georgia, serif;
-
-    font-size: 21px;
-
-    line-height: 1.75;
-}
-
-.about-text p {
-    margin: 0 0 30px;
-}
-
-.about-quote {
-    font-style: italic;
-
-    opacity: .8;
-}
-
-
-/* =========================
-   ARCHIVE
-========================= */
-
-.archive-section {
-    background: #f5f0e8;
-}
-
-.archive-list {
-    border-top: 1px solid #aaa198;
-}
-
-.archive-row {
-    display: grid;
-
-    grid-template-columns: 100px 1fr 35px;
-
-    align-items: center;
-
-    gap: 20px;
-
-    padding: 25px 0;
-
-    border-bottom: 1px solid #aaa198;
-
-    transition:
-        padding .35s,
-        background .35s;
-}
-
-.archive-link:hover {
-    padding-left: 18px;
-    padding-right: 18px;
-
-    background: rgba(41, 38, 33, .035);
-}
-
-.archive-year {
-    font-size: 10px;
-    letter-spacing: 2px;
-
-    opacity: .45;
-}
-
-.archive-title {
-    font-family: Georgia, serif;
-
-    font-size: 26px;
-}
-
-.archive-arrow {
-    text-align: right;
-
-    font-size: 18px;
-
-    opacity: .45;
-
-    transition: transform .3s;
-}
-
-.archive-link:hover .archive-arrow {
-    transform: translateX(5px);
-}
-
-.archive-disabled {
-    opacity: .55;
-}
-
-.archive-disabled .archive-arrow {
-    opacity: .3;
-}
-
-
-/* =========================
-   CLOSING SECTION
-========================= */
-
-.closing {
-    padding: 100px 7%;
-
-    background: #292621;
-    color: #f5f0e8;
-
-    text-align: center;
-}
-
-.closing-inner {
-    max-width: 700px;
-    margin: auto;
-}
-
-.closing-mark {
-    font-family: Georgia, serif;
-
-    font-size: 42px;
-
-    opacity: .5;
-
-    margin-bottom: 25px;
-}
-
-.closing-text {
-    font-family: Georgia, serif;
-
-    font-size: 25px;
-
-    line-height: 1.5;
-}
-
-.closing-small {
-    margin-top: 30px;
-
-    font-size: 9px;
-
-    letter-spacing: 3px;
-
-    text-transform: uppercase;
-
-    opacity: .45;
-}
-
-
-/* =========================
-   FOOTER
-========================= */
-
-footer {
-    padding: 42px 7%;
-
-    background: #f5f0e8;
-    color: #292621;
-
-    border-top: 1px solid #aaa198;
-
-    font-size: 9px;
-
-    letter-spacing: 2px;
-
-    text-transform: uppercase;
-}
-
-.footer-inner {
-    display: flex;
-
-    justify-content: space-between;
-    align-items: center;
-}
-
-
-/* =========================
-   MOBILE
-========================= */
-
-@media (max-width: 700px) {
-
-    nav {
-        padding: 23px 6%;
-    }
-
-    .logo {
-        font-size: 18px;
-    }
-
-    .menu {
-        gap: 14px;
-    }
-
-    .menu a:last-child {
-        display: none;
-    }
-
-    .hero {
-        min-height: 88vh;
-
-        padding: 125px 6% 90px;
-    }
-
-    h1 {
-        font-size: 70px;
-
-        letter-spacing: -2px;
-    }
-
-    .tagline {
-        font-size: 18px;
-    }
-
-    .hero-note {
-        margin-top: 55px;
-    }
-
-    section {
-        padding: 85px 6%;
-    }
-
-    h2 {
-        margin-bottom: 50px;
-    }
-
-    .poem-row {
-        grid-template-columns: 40px 1fr 25px;
-
-        gap: 12px;
-
-        padding: 24px 0;
-    }
-
-    .poem-row:hover {
-        padding-left: 8px;
-        padding-right: 8px;
-    }
-
-    .poem-title {
-        font-size: 25px;
-    }
-
-    .poem-arrow {
-        font-size: 17px;
-    }
-
-    .about-grid {
-        grid-template-columns: 1fr;
-
-        gap: 25px;
-    }
-
-    .about-text {
-        padding-top: 0;
-
-        font-size: 19px;
-    }
-
-    .archive-row {
-        grid-template-columns: 60px 1fr 25px;
-
-        gap: 12px;
-    }
-
-    .archive-title {
-        font-size: 21px;
-    }
-
-    .archive-link:hover {
-        padding-left: 8px;
-        padding-right: 8px;
-    }
-
-    .closing {
-        padding: 80px 6%;
-    }
-
-    .closing-text {
-        font-size: 21px;
-    }
-
-    footer {
-        padding: 35px 6%;
-    }
-
-    .footer-inner {
-        display: block;
-    }
-
-    .footer-right {
-        margin-top: 12px;
-    }
-
-}
-
+:root{--navy:#101c2d;--blue:#172338;--ivory:#f5ebdd;--gold:#c5a46d;--slate:#aab2bd;--ink:#292d35;--line:rgba(197,164,109,.38)}
+*{box-sizing:border-box}
+body{margin:0;background:#0b1421;color:var(--ivory);font-family:Lora,Georgia,serif;padding:24px 14px 50px}
+.shell{max-width:760px;margin:0 auto;background:var(--navy);border:1px solid rgba(197,164,109,.24);padding:24px 22px 18px;min-height:90vh}
+.topbar,.foot{display:flex;justify-content:space-between;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.15em;font-size:11px;color:var(--ivory)}
+.topbar{padding:6px 0 18px;border-bottom:1px solid var(--line)}
+.foot{padding-top:16px;margin-top:24px;border-top:1px solid var(--line);color:#c5bba9}
+a{color:inherit;text-decoration:none}
+.page{display:none}.page.active{display:block}
+.back{display:inline-block;margin:18px 0 20px;font-size:13px;color:#d9c9a9}
+.home-card,.author-card,.profile-card{background:var(--ivory);color:var(--ink);border-radius:17px}
+.home-card{margin:28px 0 26px;padding:50px 30px 42px;text-align:center;min-height:590px;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.eyebrow,.micro{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#6e725f}
+h1,h2,h3,p{margin-top:0}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(54px,10vw,78px);line-height:.96;font-weight:400;letter-spacing:-.035em;margin:12px 0}
+.rule{width:58px;border:0;border-top:1px solid var(--gold);margin:24px auto}
+.tagline{font-family:"Cormorant Garamond",Georgia,serif;font-size:25px;line-height:1.5;color:#777568;max-width:390px;margin:0 auto}
+.pill{border:1px solid var(--gold);border-radius:40px;padding:16px 30px;display:inline-block;color:#5c604e;font-size:15px;background:transparent}
+.pill span{color:#a58a56;margin-left:18px}
+.italic{font-style:italic;color:#777568;font-size:14px}
+.author-card{padding:26px 20px;text-align:center;margin-bottom:24px}
+.author-card h2{font:500 37px/1.05 "Cormorant Garamond",Georgia,serif;margin:14px 0}
+.role{font-size:14px;color:#777568;margin-bottom:0}
+.quote{font-size:14px;line-height:1.7;font-style:italic;color:#777568;max-width:420px;margin:18px auto 0}
+.section-title{font:500 30px "Cormorant Garamond",Georgia,serif;margin:20px 0 14px}
+.star{color:var(--gold);font-size:20px;margin-right:10px}
+.poem-card{background:var(--ivory);color:var(--ink);border-radius:10px;padding:15px 16px;margin:10px 0;display:flex;justify-content:space-between;align-items:center}
+.poem-card .micro{display:block;margin-bottom:7px;color:#747564}
+.poem-card strong{font:500 18px "Cormorant Garamond",Georgia,serif}
+.arrow{color:#a58a56;font-size:19px}
+.coming{padding:12px 4px 0;color:var(--ivory)}
+.coming .micro{color:#b7b5a8}
+.endnote{text-align:center;color:#c5bba9;font-style:italic;font-size:14px;margin:28px 0 0}
+.profile-card{padding:22px 18px;margin:0 auto}
+.profile-card .micro{font-size:9px}
+.profile-card h2{font:500 34px/1.05 "Cormorant Garamond",Georgia,serif;margin:12px 0}
+.byline{font-size:12px;color:#777568;margin:0 0 18px}
+.profile-card hr{border:0;border-top:1px solid #d6d0c4;margin:18px 0}
+.profile-card h3{font:500 25px "Cormorant Garamond",Georgia,serif;margin:0 0 8px}
+.profile-card p{font-size:12px;line-height:1.8;color:#55564f;margin-bottom:0}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;margin-top:14px}
+.detail .micro{display:block;margin-bottom:7px}
+.detail div:last-child{font-size:12px;color:#55564f}
+.read{display:block;text-align:center;border:1px solid var(--gold);border-radius:30px;padding:10px;margin-top:14px;color:#696653;font-size:13px}
+.poem-text{white-space:pre-line;font-size:14px;line-height:2;color:#55564f;margin-top:18px}
+@media(max-width:480px){body{padding:12px 10px 30px}.shell{padding:18px 16px 16px}.home-card{min-height:560px;padding:42px 18px 34px}.tagline{font-size:23px}.profile-card{padding:20px 16px}}
 </style>
-
 </head>
-
-
 <body>
+<main class="shell">
+<header class="topbar"><a href="#" onclick="show('home');return false">A Personal Poetry Archive</a><span id="navlabel">Home</span></header>
 
-
-<!-- =========================
-     NAVIGATION
-========================= -->
-
-<nav>
-
-    <a href="index.html" class="logo">
-        Where Words Remain
-    </a>
-
-    <div class="menu">
-
-        <a href="#poems">
-            Poems
-        </a>
-
-        <a href="#about">
-            About
-        </a>
-
-        <a href="#archive">
-            Archive
-        </a>
-
-    </div>
-
-</nav>
-
-
-<!-- =========================
-     HERO
-========================= -->
-
-<header class="hero" id="home">
-
-    <div class="hero-inner">
-
-        <div class="eyebrow">
-            A Personal Poetry Archive
-        </div>
-
-        <h1>
-            Where Words<br>
-            <em>Remain.</em>
-        </h1>
-
-        <div class="tagline">
-            Some feelings are meant to be written,
-            so they can remain.
-        </div>
-
-        <a href="#poems" class="button">
-            Explore My Poems
-        </a>
-
-        <div class="hero-note">
-            Poems · Thoughts · Things worth remembering
-        </div>
-
-    </div>
-
-</header>
-
-
-<!-- =========================
-     POEMS
-========================= -->
-
-<section id="poems">
-
-    <div class="section-inner">
-
-        <div class="section-label">
-            Selected Writings
-        </div>
-
-        <h2>
-            Poems
-        </h2>
-
-
-        <div class="poem-list">
-
-
-            <!-- MY LOST DREAMS -->
-
-            <a href="poems/my-lost-dreams.html"
-               class="poem-row">
-
-                <div class="poem-number">
-                    01
-                </div>
-
-                <div class="poem-title">
-                    My Lost Dreams
-                </div>
-
-                <div class="poem-arrow">
-                    →
-                </div>
-
-            </a>
-
-
-            <!-- LIGHT IN THE DARKNESS -->
-
-            <a href="poems/light-in-the-darkness.html"
-               class="poem-row">
-
-                <div class="poem-number">
-                    02
-                </div>
-
-                <div class="poem-title">
-                    Light in the Darkness
-                </div>
-
-                <div class="poem-arrow">
-                    →
-                </div>
-
-            </a>
-
-
-            <!-- KEDAMAIAN DIRI -->
-
-            <div class="poem-row coming-soon">
-
-                <div class="poem-number">
-                    03
-                </div>
-
-                <div class="poem-title">
-
-                    Kedamaian Diri
-
-                    <span class="coming-label">
-                        Coming Soon
-                    </span>
-
-                </div>
-
-                <div class="poem-arrow">
-                    —
-                </div>
-
-            </div>
-
-
-        </div>
-
-    </div>
-
+<section id="home" class="page active">
+  <div class="home-card">
+    <div class="eyebrow">A Collection of Words &amp; Feelings</div>
+    <h1>Where Words<br>Remain.</h1>
+    <div><hr class="rule"><p class="tagline">Some feelings are meant to be written, so they can remain.</p></div>
+    <a class="pill" href="#" onclick="show('archive');return false">Explore My Poems <span>→</span></a>
+    <p class="italic">Poems · Thoughts · Things worth remembering</p>
+  </div>
 </section>
 
-
-<!-- =========================
-     ABOUT THE AUTHOR
-========================= -->
-
-<section id="about" class="about-section">
-
-    <div class="section-inner about-grid">
-
-        <div>
-
-            <div class="section-label">
-                About the Author
-            </div>
-
-            <h2 translate="no">
-                Andina Azya<br>
-                Rahmadani
-            </h2>
-
-        </div>
-
-
-        <div class="about-text">
-
-            <p>
-                Writer &amp; Poet
-            </p>
-
-            <p class="about-quote">
-                “What is written may fade from sight,
-                but never from where it once lived.”
-            </p>
-
-        </div>
-
-    </div>
-
+<section id="archive" class="page">
+  <a class="back" href="#" onclick="show('home');return false">← Back to Home</a>
+  <div class="author-card">
+    <div class="eyebrow">About the Author</div>
+    <h2>Andina Azya<br>Rahmadani</h2>
+    <p class="role">Writer &amp; Poet</p>
+    <hr class="rule">
+    <p class="quote">“What is written may fade from sight, but never from where it once lived.”</p>
+  </div>
+  <h2 class="section-title"><span class="star">✦</span>Selected Writings</h2>
+  <a class="poem-card" href="#" onclick="show('lost');return false"><span><small class="micro">01 — 29 August 2024</small><strong>My Lost Dreams</strong></span><span class="arrow">↗</span></a>
+  <a class="poem-card" href="#" onclick="show('light');return false"><span><small class="micro">02 — 3 September 2024</small><strong>Light in the Darkness</strong></span><span class="arrow">↗</span></a>
+  <div class="coming"><small class="micro">03 — Coming Soon</small><p style="font:500 18px 'Cormorant Garamond',serif;margin:7px 0">Kedamaian Diri</p></div>
+  <hr class="rule">
+  <p class="endnote">Some words are written once, but remain for much longer.</p>
 </section>
 
-
-<!-- =========================
-     ARCHIVE
-========================= -->
-
-<section id="archive" class="archive-section">
-
-    <div class="section-inner">
-
-        <div class="section-label">
-            A Record of Works
-        </div>
-
-        <h2>
-            Archive
-        </h2>
-
-
-        <div class="archive-list">
-
-
-            <!-- MY LOST DREAMS -->
-
-            <a href="archive/my-lost-dreams.html"
-               class="archive-row archive-link">
-
-                <div class="archive-year">
-                    2024
-                </div>
-
-                <div class="archive-title">
-                    My Lost Dreams
-                </div>
-
-                <div class="archive-arrow">
-                    →
-                </div>
-
-            </a>
-
-
-            <!-- LIGHT IN THE DARKNESS -->
-
-            <a href="archive/light-in-the-darkness.html"
-               class="archive-row archive-link">
-
-                <div class="archive-year">
-                    2024
-                </div>
-
-                <div class="archive-title">
-                    Light in the Darkness
-                </div>
-
-                <div class="archive-arrow">
-                    →
-                </div>
-
-            </a>
-
-
-            <!-- KEDAMAIAN DIRI -->
-
-            <div class="archive-row archive-disabled">
-
-                <div class="archive-year">
-                    —
-                </div>
-
-                <div class="archive-title">
-                    Kedamaian Diri
-                </div>
-
-                <div class="archive-arrow">
-                    —
-                </div>
-
-            </div>
-
-
-        </div>
-
+<section id="lost" class="page">
+  <a class="back" href="#" onclick="show('archive');return false">← Back to Archive</a>
+  <article class="profile-card">
+    <small class="micro">Archive I</small>
+    <h2>My Lost Dreams</h2>
+    <p class="byline">By Andina Azya Rahmadani</p>
+    <hr>
+    <h3>About the Work</h3>
+    <p>My Lost Dreams reflects on the feeling of losing a dream that once felt certain. Through uncertainty and self-doubt, the poem follows the search for meaning after that dream has disappeared, and the hope of finding a reason to keep searching.</p>
+    <hr>
+    <h3>A Note</h3>
+    <p>My Lost Dreams was born from a dream I once carried quietly, but never truly had the chance to pursue. For a long time, the voices around me made it feel distant. Then, through the words of someone I admired, I was reminded that some dreams are worth chasing, even after we have almost let them go. This poem holds the moment I chose to look toward that dream once again, quietly hoping it might still find its way to me.</p>
+    <hr>
+    <h3>Work Details</h3>
+    <div class="details">
+      <div class="detail"><small class="micro">Written</small><div>29 August 2024</div></div>
+      <div class="detail"><small class="micro">Published</small><div>19 August 2026</div></div>
+      <div class="detail"><small class="micro">Original Title</small><div>—</div></div>
+      <div class="detail"><small class="micro">Language</small><div>Indonesian</div></div>
+      <div class="detail"><small class="micro">Type</small><div>Poetry</div></div>
+      <div class="detail"><small class="micro">Status</small><div>Published</div></div>
     </div>
-
+    <hr>
+    <h3>The Poem</h3>
+    <a class="read" href="#" onclick="show('lostpoem');return false">Read the Poem&nbsp; →</a>
+  </article>
 </section>
 
-
-<!-- =========================
-     CLOSING
-========================= -->
-
-<section class="closing">
-
-    <div class="closing-inner">
-
-        <div class="closing-mark">
-            —
-        </div>
-
-        <div class="closing-text">
-            Some words are written once,
-            but remain for much longer.
-        </div>
-
-        <div class="closing-small">
-            Where Words Remain
-        </div>
-
+<section id="light" class="page">
+  <a class="back" href="#" onclick="show('archive');return false">← Back to Archive</a>
+  <article class="profile-card">
+    <small class="micro">Archive II</small>
+    <h2>Light in the Darkness</h2>
+    <p class="byline">By Andina Azya Rahmadani</p>
+    <hr>
+    <h3>About the Work</h3>
+    <p>A poem about finding comfort, strength, and a guiding light through the words and presence of someone who inspires hope.</p>
+    <hr>
+    <h3>Work Details</h3>
+    <div class="details">
+      <div class="detail"><small class="micro">Written</small><div>3 September 2024</div></div>
+      <div class="detail"><small class="micro">Published</small><div>21 August 2026</div></div>
+      <div class="detail"><small class="micro">Original Title</small><div>Cahaya di Tengah Kegelapan</div></div>
+      <div class="detail"><small class="micro">Language</small><div>Indonesian</div></div>
+      <div class="detail"><small class="micro">Type</small><div>Poetry</div></div>
+      <div class="detail"><small class="micro">Status</small><div>Published</div></div>
     </div>
-
+    <hr><h3>The Poem</h3>
+    <a class="read" href="#" onclick="show('lightpoem');return false">Read the Poem&nbsp; →</a>
+  </article>
 </section>
 
+<section id="lostpoem" class="page">
+  <a class="back" href="#" onclick="show('lost');return false">← Back to Profile</a>
+  <article class="profile-card">
+    <small class="micro">Poem I</small><h2>My Lost Dreams</h2><p class="byline">By: Andina Azya Rahmadani<br>Written: 29 August 2024</p>
+    <div class="poem-text">Ada yang salah,
+entah mengapa.
+Semuanya telah berubah,
+saat pertama kali aku memilih impian itu,
+saat seseorang datang mendukungku.
 
-<!-- =========================
-     FOOTER
-========================= -->
+Percayalah,
+semuanya telah runtuh.
 
-<footer>
+Orang datang
+dengan tatapan kebencian.
+Entah apa yang terjadi.
+Ada yang salah dengan hatiku.
 
-    <div class="footer-inner">
+Aku melarikan diri dari impian itu.
+Ke mana aku harus pergi?
 
-        <div>
-            Where Words Remain
-        </div>
+Dalam sekejap mata,
+impian itu menghilang tanpa jejak.
+Di mana lagi aku mencari
+sebuah impian
+yang sudah lama aku dambakan?
 
-        <div class="footer-right">
-            © Andina Azya Rahmadani
-        </div>
+Walau banyak mata
+melihatku dengan kebencian,
+aku akan selalu mencoba menjadi diriku sendiri
+untuk mencari apa arti impian yang sebenarnya.</div>
+  </article>
+</section>
 
-    </div>
+<section id="lightpoem" class="page">
+  <a class="back" href="#" onclick="show('light');return false">← Back to Profile</a>
+  <article class="profile-card">
+    <small class="micro">Poem II</small><h2>Light in the Darkness</h2><p class="byline">By: Andina Azya Rahmadani<br>Written: 3 September 2024</p>
+    <div class="poem-text">Dalam malam yang pekat, ketika harapan pudar,
+Kau muncul sebagai bintang, memancarkan sinar terang,
+Suaramu menjelma pelita di jalan yang samar,
+Membimbingku melewati rintangan yang datang.
 
-</footer>
+Lirikmu bagaikan pelukan yang lembut dan hangat,
+Menenangkan luka dan mengusir rasa lelah,
+Ketika dunia terasa berat dan mimpi terasa begitu jauh,
+Kau jadi sumber kekuatan, menyemangatiku kembali.
+Di tengah keraguan yang menyelimuti hari,
+Kau menyanyikan keberanian yang membuatku berdiri,
+Dalam setiap nada, aku temukan kekuatan,
+Untuk menghadapi hari esok dengan keyakinan baru.
 
+Kau adalah cahaya yang selalu kutemukan,
+Menuntunku keluar dari gelapnya malam,
+Dengan kehadiranmu, perlahan kutemukan arah,
+Dan dalam sinarmu, aku belajar untuk bangkit kembali.</div>
+  </article>
+</section>
 
-</body>
+<footer class="foot"><span>Where Words Remain</span><a href="#" onclick="show('home');return false">Home</a></footer>
+</main>
+<script>
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');const labels={home:'Home',archive:'Archive',lost:'Profile',light:'Profile',lostpoem:'Poem I',lightpoem:'Poem II'};document.getElementById('navlabel').textContent=labels[id]||'Profile';window.scrollTo({top:0,behavior:'smooth'});}
+</script>
+</body></html>
 
 </html>
 ```
