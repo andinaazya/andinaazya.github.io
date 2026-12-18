@@ -1,23 +1,21 @@
-
+html
 <!DOCTYPE html>
 <html lang="id">
 
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>My Lost Dreams — Archive — Andina Azya Rahmadani</title>
 
 <meta name="description" content="The archive of My Lost Dreams by Andina Azya Rahmadani, written on 29 August 2024 and published on 19 August 2026.">
-
 <meta name="author" content="Andina Azya Rahmadani">
 
 <link rel="canonical" href="https://andinaazya.github.io/archive/my-lost-dreams.html">
 
-
-<!-- STRUCTURED DATA -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">
 {
@@ -42,8 +40,16 @@
 }
 </script>
 
-
 <style>
+:root {
+    --navy: #101c2d;
+    --deep-blue: #172338;
+    --ivory: #f5ebdd;
+    --gold: #c5a46d;
+    --slate: #8490a0;
+    --ink: #292d35;
+    --divider: rgba(197, 164, 109, 0.35);
+}
 
 * {
     box-sizing: border-box;
@@ -55,9 +61,9 @@ html {
 
 body {
     margin: 0;
-    background: #f5f0e8;
-    color: #292621;
-    font-family: Arial, sans-serif;
+    background: var(--navy);
+    color: var(--ivory);
+    font-family: 'Lora', serif;
 }
 
 a {
@@ -73,11 +79,14 @@ nav {
 }
 
 .logo {
-    font-family: Georgia, serif;
-    font-size: 21px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    letter-spacing: .4px;
 }
 
 .back-home {
+    color: var(--gold);
+    font-family: 'Lora', serif;
     font-size: 10px;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -90,31 +99,32 @@ main {
 }
 
 .label {
+    color: var(--gold);
     font-size: 10px;
     letter-spacing: 4px;
     text-transform: uppercase;
-    opacity: .5;
 }
 
 h1 {
-    font-family: Georgia, serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: clamp(55px, 9vw, 95px);
-    font-weight: normal;
+    font-weight: 400;
     line-height: .95;
     margin: 25px 0 15px;
+    color: var(--ivory);
 }
 
 .author {
+    color: var(--slate);
     font-size: 11px;
     letter-spacing: 1.5px;
     text-transform: uppercase;
-    opacity: .55;
 }
 
 .divider {
     width: 100%;
     height: 1px;
-    background: #aaa198;
+    background: var(--divider);
     margin: 65px 0;
 }
 
@@ -123,50 +133,48 @@ section {
 }
 
 .section-label {
+    color: var(--gold);
     font-size: 10px;
     letter-spacing: 4px;
     text-transform: uppercase;
-    opacity: .5;
     margin-bottom: 25px;
 }
 
 .text {
     max-width: 650px;
-    font-family: Georgia, serif;
-    font-size: 19px;
-    line-height: 1.9;
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    line-height: 2;
+    color: var(--ivory);
 }
 
 .text p {
     margin: 0;
 }
 
-
 /* A NOTE */
 
 .note-section {
-    background: #292621;
-    color: #f5f0e8;
+    background: var(--deep-blue);
+    color: var(--ivory);
     margin-left: -8.5%;
     margin-right: -8.5%;
     padding: 80px 8.5%;
-}
-
-.note-section .section-label {
-    opacity: .55;
+    border-top: 1px solid var(--divider);
+    border-bottom: 1px solid var(--divider);
 }
 
 .note {
     max-width: 650px;
-    font-family: Georgia, serif;
-    font-size: 19px;
-    line-height: 1.9;
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    line-height: 2;
+    color: var(--ivory);
 }
 
 .note p {
     margin: 0;
 }
-
 
 /* WORK DETAILS */
 
@@ -177,48 +185,47 @@ section {
 .details {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    border-top: 1px solid #aaa198;
+    border-top: 1px solid var(--divider);
 }
 
 .detail {
     padding: 20px 0;
-    border-bottom: 1px solid #aaa198;
+    border-bottom: 1px solid var(--divider);
 }
 
 .detail-label {
+    color: var(--slate);
     font-size: 9px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    opacity: .5;
     margin-bottom: 8px;
 }
 
 .detail-value {
-    font-family: Georgia, serif;
-    font-size: 17px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    color: var(--ivory);
 }
-
 
 /* THE POEM */
 
 .poem-section {
-    background: #292621;
-    color: #f5f0e8;
+    background: var(--deep-blue);
+    color: var(--ivory);
     margin-left: -8.5%;
     margin-right: -8.5%;
     padding: 80px 8.5%;
     margin-bottom: 0;
-}
-
-.poem-section .section-label {
-    opacity: .55;
+    border-top: 1px solid var(--divider);
+    border-bottom: 1px solid var(--divider);
 }
 
 .read-poem {
     display: inline-block;
     margin-top: 5px;
     padding-bottom: 8px;
-    border-bottom: 1px solid #f5f0e8;
+    border-bottom: 1px solid var(--gold);
+    color: var(--gold);
     font-size: 10px;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -226,9 +233,9 @@ section {
 }
 
 .read-poem:hover {
-    opacity: .6;
+    color: var(--ivory);
+    border-color: var(--ivory);
 }
-
 
 /* NAVIGATION */
 
@@ -240,6 +247,7 @@ section {
 }
 
 .navigation a {
+    color: var(--gold);
     font-size: 10px;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -247,28 +255,27 @@ section {
 }
 
 .navigation a:hover {
-    opacity: .5;
+    color: var(--ivory);
 }
 
 footer {
     padding: 40px 7%;
-    border-top: 1px solid #aaa198;
+    border-top: 1px solid var(--divider);
+    color: var(--slate);
     font-size: 9px;
     letter-spacing: 2px;
     text-transform: uppercase;
 }
 
-
 /* MOBILE */
 
 @media (max-width: 700px) {
-
     nav {
         padding: 23px 6%;
     }
 
     .logo {
-        font-size: 18px;
+        font-size: 21px;
     }
 
     main {
@@ -281,7 +288,7 @@ footer {
 
     .text,
     .note {
-        font-size: 18px;
+        font-size: 16px;
         line-height: 1.9;
     }
 
@@ -311,21 +318,13 @@ footer {
         gap: 25px;
         align-items: flex-start;
     }
-
 }
-
 </style>
-
 </head>
-
 
 <body>
 
-
-<!-- NAVIGATION -->
-
 <nav>
-
     <a href="../index.html" class="logo">
         Where Words Remain
     </a>
@@ -333,63 +332,47 @@ footer {
     <a href="../index.html#archive" class="back-home">
         ← Back to Archive
     </a>
-
 </nav>
 
-
 <main>
-
 
     <div class="label">
         Archive I
     </div>
 
-
     <h1>
         My Lost Dreams
     </h1>
-
 
     <div class="author">
         By: Andina Azya Rahmadani
     </div>
 
-
     <div class="divider"></div>
 
-
     <!-- ABOUT THE WORK -->
-
     <section>
-
         <div class="section-label">
             About the Work
         </div>
 
         <div class="text">
-
             <p>
                 My Lost Dreams reflects on the feeling of losing a dream
                 that once felt certain. Through uncertainty and self-doubt,
                 the poem follows the search for meaning after that dream
                 has disappeared, and the hope of finding a reason to keep searching.
             </p>
-
         </div>
-
     </section>
 
-
     <!-- A NOTE -->
-
     <section class="note-section">
-
         <div class="section-label">
             A Note
         </div>
 
         <div class="note">
-
             <p>
                 My Lost Dreams was born from a dream I once carried quietly,
                 but never truly had the chance to pursue. For a long time,
@@ -399,116 +382,58 @@ footer {
                 This poem holds the moment I chose to look toward that dream
                 once again, quietly hoping it might still find its way to me.
             </p>
-
         </div>
-
     </section>
 
-
     <!-- WORK DETAILS -->
-
     <section class="details-section">
-
         <div class="section-label">
             Work Details
         </div>
 
-
         <div class="details">
 
-
             <div class="detail">
-
-                <div class="detail-label">
-                    Written
-                </div>
-
-                <div class="detail-value">
-                    29 August 2024
-                </div>
-
+                <div class="detail-label">Written</div>
+                <div class="detail-value">29 August 2024</div>
             </div>
 
-
             <div class="detail">
-
-                <div class="detail-label">
-                    Published
-                </div>
-
-                <div class="detail-value">
-                    19 August 2026
-                </div>
-
+                <div class="detail-label">Published</div>
+                <div class="detail-value">19 August 2026</div>
             </div>
 
-
             <div class="detail">
-
-                <div class="detail-label">
-                    Language
-                </div>
-
-                <div class="detail-value">
-                    Indonesian
-                </div>
-
+                <div class="detail-label">Language</div>
+                <div class="detail-value">Indonesian</div>
             </div>
 
-
             <div class="detail">
-
-                <div class="detail-label">
-                    Type
-                </div>
-
-                <div class="detail-value">
-                    Poetry
-                </div>
-
+                <div class="detail-label">Type</div>
+                <div class="detail-value">Poetry</div>
             </div>
 
-
             <div class="detail">
-
-                <div class="detail-label">
-                    Status
-                </div>
-
-                <div class="detail-value">
-                    Published
-                </div>
-
+                <div class="detail-label">Status</div>
+                <div class="detail-value">Published</div>
             </div>
-
 
         </div>
-
     </section>
 
-
     <!-- THE POEM -->
-
     <section class="poem-section">
-
         <div class="section-label">
             The Poem
         </div>
 
-        <a href="../poems/my-lost-dreams.html"
-           class="read-poem">
-
+        <a href="../poems/my-lost-dreams.html" class="read-poem">
             Read the Complete Poem →
-
         </a>
-
     </section>
 
-
     <!-- NAVIGATION -->
-
     <div class="navigation">
-
         <a href="../index.html#archive">
             ← Back to Archive
         </a>
@@ -516,27 +441,15 @@ footer {
         <a href="../poems/my-lost-dreams.html">
             Read the Poem →
         </a>
-
     </div>
-
 
 </main>
 
-
-<!-- FOOTER -->
-
 <footer>
-
     Where Words Remain
-
     <br><br>
-
     A Personal Poetry Archive
-
 </footer>
 
-
 </body>
-
 </html>
-```
