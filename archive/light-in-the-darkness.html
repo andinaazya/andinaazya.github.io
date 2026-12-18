@@ -1,22 +1,14 @@
+```html
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Light in the Darkness — Archive — Andina Azya Rahmadani</title>
-
 <meta name="description" content="The archive of Light in the Darkness by Andina Azya Rahmadani, written on 3 September 2024 and published on 21 August 2026.">
-
 <meta name="author" content="Andina Azya Rahmadani">
-
 <link rel="canonical" href="https://andinaazya.github.io/archive/light-in-the-darkness.html">
-
-
-<!-- STRUCTURED DATA -->
 
 <script type="application/ld+json">
 {
@@ -42,22 +34,29 @@
 }
 </script>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 
 <style>
-
-* {
-    box-sizing: border-box;
+:root {
+    --navy: #101C2D;
+    --blue: #172338;
+    --ivory: #F5EBDD;
+    --gold: #C5A46D;
+    --slate: #AAB2BD;
+    --line: rgba(197,164,109,.38);
 }
 
-html {
-    scroll-behavior: smooth;
-}
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
 
 body {
     margin: 0;
-    background: #f5f0e8;
-    color: #292621;
-    font-family: Arial, sans-serif;
+    background: var(--navy);
+    color: var(--ivory);
+    font-family: 'Lora', Georgia, serif;
 }
 
 a {
@@ -70,17 +69,20 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    border-bottom: 1px solid var(--line);
 }
 
 .logo {
-    font-family: Georgia, serif;
-    font-size: 21px;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 25px;
+    color: var(--ivory);
 }
 
 .back-home {
     font-size: 10px;
     letter-spacing: 2px;
     text-transform: uppercase;
+    color: var(--gold);
 }
 
 main {
@@ -89,146 +91,132 @@ main {
     padding: 100px 7% 0;
 }
 
-.label {
+.label,
+.section-label {
     font-size: 10px;
     letter-spacing: 4px;
     text-transform: uppercase;
-    opacity: .5;
+    color: var(--gold);
 }
 
 h1 {
-    font-family: Georgia, serif;
+    font-family: 'Cormorant Garamond', Georgia, serif;
     font-size: clamp(55px, 9vw, 95px);
-    font-weight: normal;
+    font-weight: 400;
     line-height: .95;
     margin: 25px 0 15px;
+    color: var(--ivory);
 }
 
 .author {
     font-size: 11px;
     letter-spacing: 1.5px;
     text-transform: uppercase;
-    opacity: .55;
+    color: var(--slate);
 }
 
 .divider {
     width: 100%;
     height: 1px;
-    background: #aaa198;
+    background: var(--line);
     margin: 65px 0;
 }
 
-section {
-    margin-bottom: 75px;
-}
+section { margin-bottom: 75px; }
 
-.section-label {
-    font-size: 10px;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    opacity: .5;
-    margin-bottom: 25px;
-}
+.section-label { margin-bottom: 25px; }
 
 .text {
     max-width: 650px;
-    font-family: Georgia, serif;
-    font-size: 19px;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 17px;
     line-height: 1.9;
+    color: var(--ivory);
 }
 
-.text p {
-    margin: 0;
-}
-
+.text p { margin: 0; }
 
 /* A NOTE */
 
 .note-section {
-    background: #292621;
-    color: #f5f0e8;
+    background: var(--blue);
+    color: var(--ivory);
     margin-left: -8.5%;
     margin-right: -8.5%;
     padding: 80px 8.5%;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
 }
 
-.note-section .section-label {
-    opacity: .55;
-}
+.note-section .section-label { color: var(--gold); }
 
 .note {
     max-width: 650px;
-    font-family: Georgia, serif;
-    font-size: 19px;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 17px;
     line-height: 1.9;
+    color: var(--ivory);
 }
 
-.note p {
-    margin: 0;
-}
-
+.note p { margin: 0; }
 
 /* WORK DETAILS */
 
-.details-section {
-    padding-top: 5px;
-}
+.details-section { padding-top: 5px; }
 
 .details {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    border-top: 1px solid #aaa198;
+    border-top: 1px solid var(--line);
 }
 
 .detail {
     padding: 20px 0;
-    border-bottom: 1px solid #aaa198;
+    border-bottom: 1px solid var(--line);
 }
 
 .detail-label {
     font-size: 9px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    opacity: .5;
+    color: var(--slate);
     margin-bottom: 8px;
 }
 
 .detail-value {
-    font-family: Georgia, serif;
-    font-size: 17px;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 21px;
+    color: var(--ivory);
 }
-
 
 /* THE POEM */
 
 .poem-section {
-    background: #292621;
-    color: #f5f0e8;
+    background: var(--blue);
+    color: var(--ivory);
     margin-left: -8.5%;
     margin-right: -8.5%;
     padding: 80px 8.5%;
     margin-bottom: 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
 }
 
-.poem-section .section-label {
-    opacity: .55;
-}
+.poem-section .section-label { color: var(--gold); }
 
 .read-poem {
     display: inline-block;
     margin-top: 5px;
     padding-bottom: 8px;
-    border-bottom: 1px solid #f5f0e8;
+    border-bottom: 1px solid var(--gold);
+    color: var(--ivory);
     font-size: 10px;
     letter-spacing: 2px;
     text-transform: uppercase;
     transition: .3s;
 }
 
-.read-poem:hover {
-    opacity: .6;
-}
-
+.read-poem:hover { color: var(--gold); }
 
 /* NAVIGATION */
 
@@ -237,57 +225,45 @@ section {
     justify-content: space-between;
     align-items: center;
     padding: 35px 0 90px;
+    gap: 20px;
 }
 
 .navigation a {
     font-size: 10px;
     letter-spacing: 2px;
     text-transform: uppercase;
+    color: var(--gold);
     transition: .3s;
 }
 
-.navigation a:hover {
-    opacity: .5;
-}
+.navigation a:hover { color: var(--ivory); }
 
 footer {
     padding: 40px 7%;
-    border-top: 1px solid #aaa198;
+    border-top: 1px solid var(--line);
     font-size: 9px;
     letter-spacing: 2px;
     text-transform: uppercase;
+    color: var(--slate);
 }
-
 
 /* MOBILE */
 
 @media (max-width: 700px) {
+    nav { padding: 23px 6%; }
 
-    nav {
-        padding: 23px 6%;
-    }
+    .logo { font-size: 21px; }
 
-    .logo {
-        font-size: 18px;
-    }
+    main { padding: 70px 6% 0; }
 
-    main {
-        padding: 70px 6% 0;
-    }
+    h1 { font-size: 60px; }
 
-    h1 {
-        font-size: 60px;
-    }
-
-    .text,
-    .note {
-        font-size: 18px;
+    .text, .note {
+        font-size: 16px;
         line-height: 1.9;
     }
 
-    .details {
-        grid-template-columns: 1fr;
-    }
+    .details { grid-template-columns: 1fr; }
 
     .note-section,
     .poem-section {
@@ -311,63 +287,31 @@ footer {
         gap: 25px;
         align-items: flex-start;
     }
-
 }
-
 </style>
-
 </head>
-
 
 <body>
 
-
-<!-- NAVIGATION -->
-
 <nav>
-
-    <a href="../index.html" class="logo">
-        Where Words Remain
-    </a>
-
-    <a href="../index.html#archive" class="back-home">
-        ← Back to Archive
-    </a>
-
+    <a href="../index.html" class="logo">Where Words Remain</a>
+    <a href="../index.html#archive" class="back-home">← Back to Archive</a>
 </nav>
-
 
 <main>
 
+    <div class="label">Archive II</div>
 
-    <div class="label">
-        Archive II
-    </div>
+    <h1>Light in the Darkness</h1>
 
-
-    <h1>
-        Light in the Darkness
-    </h1>
-
-
-    <div class="author">
-        By: Andina Azya Rahmadani
-    </div>
-
+    <div class="author">By: Andina Azya Rahmadani</div>
 
     <div class="divider"></div>
 
-
     <!-- ABOUT THE WORK -->
-
     <section>
-
-        <div class="section-label">
-            About the Work
-        </div>
-
+        <div class="section-label">About the Work</div>
         <div class="text">
-
             <p>
                 Light in the Darkness portrays how someone can become
                 a source of strength and hope during difficult moments.
@@ -375,22 +319,13 @@ footer {
                 expresses how inspiration from someone admired can provide
                 comfort, courage, and a reason to keep moving forward.
             </p>
-
         </div>
-
     </section>
 
-
     <!-- A NOTE -->
-
     <section class="note-section">
-
-        <div class="section-label">
-            A Note
-        </div>
-
+        <div class="section-label">A Note</div>
         <div class="note">
-
             <p>
                 Light in the Darkness was written from a quiet feeling
                 of gratitude toward someone whose presence became meaningful
@@ -398,169 +333,75 @@ footer {
                 someone's smile, words, or presence can make difficult
                 days feel a little lighter.
             </p>
-
         </div>
-
     </section>
 
-
     <!-- WORK DETAILS -->
-
     <section class="details-section">
-
-        <div class="section-label">
-            Work Details
-        </div>
-
+        <div class="section-label">Work Details</div>
 
         <div class="details">
 
-
             <div class="detail">
-
-                <div class="detail-label">
-                    Written
-                </div>
-
-                <div class="detail-value">
-                    3 September 2024
-                </div>
-
+                <div class="detail-label">Written</div>
+                <div class="detail-value">3 September 2024</div>
             </div>
 
-
             <div class="detail">
-
-                <div class="detail-label">
-                    Published
-                </div>
-
-                <div class="detail-value">
-                    21 August 2026
-                </div>
-
+                <div class="detail-label">Published</div>
+                <div class="detail-value">21 August 2026</div>
             </div>
 
-
             <div class="detail">
-
-                <div class="detail-label">
-                    Original Title
-                </div>
-
-                <div class="detail-value">
-                    Cahaya di Tengah Kegelapan
-                </div>
-
+                <div class="detail-label">Original Title</div>
+                <div class="detail-value">Cahaya di Tengah Kegelapan</div>
             </div>
 
-
             <div class="detail">
-
-                <div class="detail-label">
-                    Language
-                </div>
-
-                <div class="detail-value">
-                    Indonesian
-                </div>
-
+                <div class="detail-label">Language</div>
+                <div class="detail-value">Indonesian</div>
             </div>
 
-
             <div class="detail">
-
-                <div class="detail-label">
-                    Type
-                </div>
-
-                <div class="detail-value">
-                    Poetry
-                </div>
-
+                <div class="detail-label">Type</div>
+                <div class="detail-value">Poetry</div>
             </div>
 
-
             <div class="detail">
-
-                <div class="detail-label">
-                    Collection
-                </div>
-
-                <div class="detail-value">
-                    Where Words Remain
-                </div>
-
+                <div class="detail-label">Collection</div>
+                <div class="detail-value">Where Words Remain</div>
             </div>
 
-
             <div class="detail">
-
-                <div class="detail-label">
-                    Status
-                </div>
-
-                <div class="detail-value">
-                    Published
-                </div>
-
+                <div class="detail-label">Status</div>
+                <div class="detail-value">Published</div>
             </div>
-
 
         </div>
-
     </section>
-
 
     <!-- THE POEM -->
-
     <section class="poem-section">
-
-        <div class="section-label">
-            The Poem
-        </div>
-
-        <a href="../poems/light-in-the-darkness.html"
-           class="read-poem">
-
+        <div class="section-label">The Poem</div>
+        <a href="../poems/light-in-the-darkness.html" class="read-poem">
             Read the Complete Poem →
-
         </a>
-
     </section>
 
-
     <!-- NAVIGATION -->
-
     <div class="navigation">
-
-        <a href="../index.html#archive">
-            ← Back to Archive
-        </a>
-
-        <a href="../poems/light-in-the-darkness.html">
-            Read the Poem →
-        </a>
-
+        <a href="../index.html#archive">← Back to Archive</a>
+        <a href="../poems/light-in-the-darkness.html">Read the Poem →</a>
     </div>
-
 
 </main>
 
-
-<!-- FOOTER -->
-
 <footer>
-
     Where Words Remain
-
     <br><br>
-
     A Personal Poetry Archive
-
 </footer>
 
-
 </body>
-
 </html>
+
